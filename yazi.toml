@@ -5,6 +5,3 @@ show_hidden = true
 id  = "git"
 url = "*"
 run = "git"
-
-[preview]
-image_filter = "triangle"
