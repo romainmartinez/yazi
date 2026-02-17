@@ -1,0 +1,11 @@
+[[mgr.prepend_keymap]]
+on = [ "<C-o>" ]
+run = "shell 'open -R \"$0\"' --confirm"
+desc = "Reveal in Finder"
+
+[[mgr.prepend_keymap]]
+on = [ "<C-t>" ]
+run = "tab_create --current"
+desc = "Create a new tab"
+
+
