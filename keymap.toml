@@ -8,4 +8,9 @@ on = [ "<C-t>" ]
 run = "tab_create --current"
 desc = "Create a new tab"
 
+[[mgr.prepend_keymap]]
+on = [ "<C-g>" ]
+run = "plugin git-status"
+desc = "Toggle git status on folders"
+
 

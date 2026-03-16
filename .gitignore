@@ -1,3 +1,4 @@
-plugins/
+plugins/*
+!plugins/git-status.yazi/
 flavors/
 tags/
