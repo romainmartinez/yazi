@@ -1,7 +1,12 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "230b9c6"
-hash = "270915fa8282a19908449530ff66f7e2"
+rev = "442d908"
+hash = "6849444b7c2df08eace83f3f86fb55a3"
+
+[[plugin.deps]]
+use = "cap153/tv"
+rev = "b6b1f12"
+hash = "4bdf0523d3711d20982ad80b061dedf2"
 
 [flavor]
 deps = []

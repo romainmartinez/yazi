@@ -13,4 +13,9 @@ on = [ "<C-g>" ]
 run = "plugin git-status"
 desc = "Toggle git status on folders"
 
+[[mgr.prepend_keymap]]
+on = [ "<C-f>" ]
+run = "plugin tv text"
+desc = "Grep files via television, open in nvim at match"
+
 
